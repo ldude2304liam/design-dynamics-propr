@@ -543,7 +543,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 467f47394ca10964eb18493ea4e1c99d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ResourceManager
-  startingResources: 1000
+  startingResources: 500
   resourcesText: {fileID: 1526947618}
 --- !u!1 &265142204
 GameObject:
@@ -1657,6 +1657,8 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 42ed8e6a65bca5743adf212a41ae7eaf, type: 2}
   - {fileID: 11400000, guid: f798bcb5042d9904996373f5f5834683, type: 2}
   - {fileID: 11400000, guid: 36ae515ea8716ea49b9f3507c547eb89, type: 2}
+  - {fileID: 11400000, guid: 9ff0fd5b101af0148ba7233080291f27, type: 2}
+  - {fileID: 11400000, guid: ba943ab6763263a4da333f6933d76dc5, type: 2}
   spawnPoint: {fileID: 2067585770}
   pathPoints:
   - {fileID: 307475428}
