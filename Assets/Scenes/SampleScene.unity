@@ -1659,6 +1659,11 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 36ae515ea8716ea49b9f3507c547eb89, type: 2}
   - {fileID: 11400000, guid: 9ff0fd5b101af0148ba7233080291f27, type: 2}
   - {fileID: 11400000, guid: ba943ab6763263a4da333f6933d76dc5, type: 2}
+  - {fileID: 11400000, guid: f285c244ea5c5574f8b35ea01bbe7c72, type: 2}
+  - {fileID: 11400000, guid: e90d1d41f22fe194f9acd0bc910bb16c, type: 2}
+  - {fileID: 11400000, guid: 9078f7171150a414b8afc7ff646b9f38, type: 2}
+  - {fileID: 11400000, guid: 6dfce7d4187ff224c8c7c2e88a1c96c4, type: 2}
+  - {fileID: 11400000, guid: ea54a94b5fa5a0e43a2ec03abe6ebc80, type: 2}
   spawnPoint: {fileID: 2067585770}
   pathPoints:
   - {fileID: 307475428}
