@@ -67,6 +67,6 @@
         "*.sln": "*.csproj",
         "*.slnx": "*.csproj"
     },
-    "dotnet.defaultSolution": "design dynamics propr.slnx",
+    "dotnet.defaultSolution": "design-dynamics-propr.slnx",
     "dotnet.enableWorkspaceBasedDevelopment": false
 }
